@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STREAMCUT AI — turn livestreams into vertical clips</title>
+<meta name="description" content="STREAMCUT AI is a personal Windows desktop app that finds highlights in livestream recordings, edits them into vertical clips and, after the creator approves each clip, publishes it to the creator's own TikTok account through TikTok's official Content Posting API.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="brand" href="./"><i></i>STREAMCUT AI</a>
+  <a href="./" aria-current="page">Home</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a>
+</nav></div></header>
+<main><div class="wrap">
+  <h1>Livestream highlights, edited into vertical clips.</h1>
+  <p class="lead">STREAMCUT AI is a personal desktop application for Windows. It finds the best moments in livestream
+    recordings, edits them into 9:16 clips with subtitles and — only after the creator approves each clip — publishes
+    them to the creator's own TikTok account using TikTok's official Content Posting API.</p>
+
+  <div class="cards">
+    <div class="card"><h3>Runs on your PC</h3><p>Analysis, editing and rendering happen locally on the user's computer. There is no STREAMCUT cloud service and no account with us.</p></div>
+    <div class="card"><h3>You approve every post</h3><p>Nothing is posted automatically without approval. For each clip the creator reviews the video, caption and TikTok settings and presses “Approve and schedule”.</p></div>
+    <div class="card"><h3>Official TikTok integration</h3><p>Login Kit for Desktop and the Content Posting API (Direct Post). The app never sees the TikTok password and can be disconnected at any time.</p></div>
+  </div>
+
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li><strong>Find moments.</strong> The app reads recordings of channels the user follows or videos the user imports, and looks for funny moments, reactions and interesting dialogue.</li>
+    <li><strong>Edit.</strong> It cuts each moment into a 1080×1920 vertical clip with subtitles. Clips appear in the “In review” section.</li>
+    <li><strong>Approve.</strong> The creator watches the clip, edits the caption and hashtags, chooses who can view the post (no default is preselected) and which interactions are allowed, and confirms TikTok's Music Usage Confirmation.</li>
+    <li><strong>Publish on schedule.</strong> Approved clips are queued into the creator's chosen time slots and uploaded to the creator's own TikTok account through the Content Posting API. The creator can reschedule, edit or cancel any queued post.</li>
+    <li><strong>Track.</strong> The app shows the publishing status and, where TikTok provides it, view, like, comment and share counts of posts it published.</li>
+  </ol>
+
+  <h2>TikTok permissions used</h2>
+  <table>
+    <tr><th>Scope</th><th>Why</th></tr>
+    <tr><td><code>user.info.basic</code></td><td>Show which TikTok account is connected (display name, avatar, open ID).</td></tr>
+    <tr><td><code>video.publish</code></td><td>Publish clips the creator approved to the creator's own account (Direct Post) and check their processing status.</td></tr>
+    <tr><td><code>video.list</code></td><td>Show view, like, comment and share counts for posts published through the app.</td></tr>
+  </table>
+
+  <h2>Content rights</h2>
+  <p>STREAMCUT AI only lets a clip be scheduled for TikTok when the user has confirmed they hold the rights to the source
+    (their own content, a channel whose owner gave permission, or content under a free licence). The user remains
+    responsible for what they publish — see the <a href="terms.html">Terms of Service</a>.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about the app, these documents or your data: <a href="mailto:vovk.shevchyk@gmail.com">vovk.shevchyk@gmail.com</a>.</p>
+</div></main>
+<footer><div class="wrap"><span>© 2026 STREAMCUT AI</span><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a>
+  <span>STREAMCUT AI is an independent project and is not affiliated with or endorsed by TikTok, Twitch or YouTube.</span></div></footer>
+</body>
+</html>

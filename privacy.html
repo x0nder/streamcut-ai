@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — STREAMCUT AI</title>
+<meta name="description" content="How STREAMCUT AI handles data, including data received from TikTok.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="brand" href="./"><i></i>STREAMCUT AI</a>
+  <a href="./">Home</a><a href="terms.html">Terms</a><a href="privacy.html" aria-current="page">Privacy</a>
+</nav></div></header>
+<main><div class="wrap">
+  <h1>Privacy Policy</h1>
+  <p class="meta">Effective date: December 1, 2026</p>
+
+  <p>This policy explains what data STREAMCUT AI (“the app”, “we”) processes and why. STREAMCUT AI is a desktop
+    application that runs on the user's own Windows computer. <strong>The developer does not operate any server that
+    receives your data.</strong> Everything described below is stored on your computer unless a section says otherwise.</p>
+
+  <h2>1. Who is responsible</h2>
+  <p>The app is provided by the developer of STREAMCUT AI, an independent individual developer.
+    Contact: <a href="mailto:vovk.shevchyk@gmail.com">vovk.shevchyk@gmail.com</a>.</p>
+
+  <h2>2. Data received from TikTok</h2>
+  <p>If you connect a TikTok account (Login Kit for Desktop, OAuth 2.0 with PKCE), the app receives and uses:</p>
+  <table>
+    <tr><th>Data</th><th>Purpose</th><th>Where it is kept</th></tr>
+    <tr><td>Access token and refresh token, granted scopes, open ID</td><td>To call the TikTok API on your behalf.</td><td>On your computer only, encrypted with Windows DPAPI (usable only by your Windows user account). Never written to logs.</td></tr>
+    <tr><td>Display name, username, nickname and avatar (<code>user.info.basic</code>, creator info)</td><td>To show which account is connected and which account a post will go to, as TikTok requires.</td><td>Your computer.</td></tr>
+    <tr><td>Posting options of your account (allowed privacy levels, whether comments/duet/stitch are available, maximum video length)</td><td>To offer only options your account allows.</td><td>Fetched when needed; cached briefly in memory.</td></tr>
+    <tr><td>Publish ID, post status, post ID and share link of posts published through the app</td><td>To show whether a post succeeded and to avoid publishing the same clip twice.</td><td>Your computer (local database).</td></tr>
+    <tr><td>View, like, comment and share counts of those posts (<code>video.list</code>)</td><td>To show basic statistics in the app.</td><td>Your computer (local database).</td></tr>
+  </table>
+  <p>The app does not read your private messages, followers, other people's data or videos you did not publish
+    through the app. TikTok data is used only to provide these features to you; it is <strong>not sold, not shared
+    with third parties, not used for advertising and not used to train AI models</strong>.</p>
+
+  <h2>3. Data you send to TikTok</h2>
+  <p>When you approve a clip and its scheduled time arrives, the app uploads that video file and the caption, privacy
+    level, interaction settings and content-disclosure settings you chose to TikTok. TikTok's own
+    <a href="https://www.tiktok.com/legal/page/row/privacy-policy/en" rel="noopener">Privacy Policy</a> applies to
+    content once it is on TikTok.</p>
+
+  <h2>4. Videos and recordings</h2>
+  <ul>
+    <li>The app reads livestream recordings of channels you add or files you import. Recordings are streamed for
+      analysis; only short sections around selected moments are downloaded temporarily, and temporary files are deleted
+      after processing. Full multi-hour recordings are not stored.</li>
+    <li>Analysis runs locally on your computer: speech recognition (to create subtitles), audio analysis, and face
+      <em>detection</em> to locate a streamer's webcam area for the vertical layout. The app does not perform facial
+      recognition or identify people and does not create or store biometric templates.</li>
+    <li>Finished clips, transcripts and analysis results are stored on your computer until you delete them.</li>
+  </ul>
+
+  <h2>5. Other services the app talks to</h2>
+  <table>
+    <tr><th>Service</th><th>When</th><th>What is sent</th></tr>
+    <tr><td>TikTok</td><td>If you connect an account</td><td>As described in sections 2–3.</td></tr>
+    <tr><td>Twitch, YouTube, Kick, Internet Archive</td><td>For channels/recordings you add</td><td>Standard requests for public channel information and recordings, like a video player makes. Optional API keys you provide are stored on your computer.</td></tr>
+    <tr><td>Tailscale (optional)</td><td>If you enable phone access</td><td>Runs in your own Tailscale account; the app makes itself reachable only inside your private network.</td></tr>
+    <tr><td>Browser push services (e.g. Apple, Google)</td><td>If you enable notifications on your phone</td><td>Short notifications (e.g. “clip published”), end-to-end encrypted (Web Push, RFC 8291).</td></tr>
+  </table>
+  <p>The app contains no analytics, tracking or advertising SDKs. This website uses no cookies; the hosting provider
+    may keep standard technical access logs (such as IP address and time of request).</p>
+
+  <h2>6. Retention and deletion</h2>
+  <ul>
+    <li><strong>Disconnect TikTok:</strong> in the app, Publishing (Публикации) → TikTok → “Disconnect TikTok” (Отключить TikTok). This revokes the
+      app's access at TikTok and deletes the stored tokens and account details. You can also remove access at any time in
+      the TikTok app's settings, in the section that lists apps connected to your account.</li>
+    <li>Queue entries, statistics, clips and other local data can be deleted in the app or by deleting the app's data
+      folder. Uninstalling the app and deleting its folder removes all of its data from your computer.</li>
+    <li>Because the developer holds none of your data, there is nothing to delete on our side; if you have questions,
+      contact us at the address above.</li>
+  </ul>
+
+  <h2>7. Security</h2>
+  <p>Credentials are encrypted at rest with Windows DPAPI. Connections to TikTok use HTTPS. Phone access requires a
+    one-time pairing code and a per-device token; the app's local server listens only on your own computer.</p>
+
+  <h2>8. Your rights</h2>
+  <p>Depending on where you live (for example under the EU GDPR) you may have rights to access, correct, delete or
+    restrict processing of your personal data and to complain to a data protection authority. Since your data stays on
+    your computer, you can exercise most of these rights directly in the app; for anything else, write to
+    <a href="mailto:vovk.shevchyk@gmail.com">vovk.shevchyk@gmail.com</a>.</p>
+
+  <h2>9. Children</h2>
+  <p>The app is not directed at children and must not be used by anyone below the minimum age TikTok requires.</p>
+
+  <h2>10. Changes</h2>
+  <p>We will update this page if the app's data handling changes and will change the effective date above.</p>
+</div></main>
+<footer><div class="wrap"><span>© 2026 STREAMCUT AI</span><a href="./">Home</a><a href="terms.html">Terms of Service</a></div></footer>
+</body>
+</html>
